@@ -45,6 +45,6 @@ Recommendations:
 16. Using Oracle hints like /*+ APPEND PARALLEL NOCACHE.....*/
 
 
-HINTS
---------
+**HINTS**
+**--------**
 http://psoug.org/reference/hints.html
