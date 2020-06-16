@@ -32,6 +32,10 @@ Whenever there is an OR condition both the columns in the OR operator has to be 
 
 12. **Case Study 11:** When dealing with co-related subqueries, make sure that the co-related subquery is not executed first. THis will make all the rows from the outer table to be passed in as an arguemnt to the co-related subquery. The simple resolution is to pass less and less number of row values inside the co-related subquery.
 
+13. **Case Study 12:** Use the fundamental approach always and start with such a column in the where part of the clause which qulaifies for the east number of rows. In this case, E.EMPLOYEE_ID IN ( SELECT MANAGER_ID FROM DEPARTMENTS D2 WHERE DEPARTMENT_ID=10 ) is going to qualify for only one row i.e. E.EMPLOYEE_ID = 200 since EMPLOYEE_ID in EMPLOYEES is a primary key. later join of EMPLOYEES table with DEPARTMENTS table is also going to qualify for only one row as DEPARMENT_ID is a primary key in DEPARTMENTS tables. Same is applicable for join operations on JOBS, LOCATIONS and COUNTRIES table.
+
+Always use the exist operator in the end.
+
 
 
 
