@@ -22,6 +22,5 @@ the least number of rows. In this case, EMPLOYEE_ID IN ( 100,101,102,103,104,105
 EMPLOYEE_ID > 0 is going to access the entire table. 
 Hence, in this case the EMPLOYEES table should be accessed using EMPLOYEE_ID IN ( 100,101,102,103,104,105 ).
 
-
-
+9. **Case Study 8:** Whenever there is an OR condition both the columns in the OR operator has to be scanned separately using a separate index
 
