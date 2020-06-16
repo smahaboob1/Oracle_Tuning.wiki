@@ -1,7 +1,7 @@
 1. Query execution should not start with join operation
 2. Create Index on the column which has max number of distinct rows (close to total records in the table)
 3. Create Index on the column that has '=' operator in SQL (< or > will return multiple records)
-4. Runnning Sub Query first (if EXISTS is not used)
+4. Running Sub Query first (if EXISTS is not used)
 
 5. **Case Study 4:** Whenever there is a join operation, 
 we have to make sure that the join condition columns used for both the tables should be a primary/unique key 
