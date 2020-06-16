@@ -37,6 +37,7 @@ Whenever there is an OR condition both the columns in the OR operator has to be 
 Always use the exist operator in the end.
 
 
+14. **Case Study 13:** When dealing with merge join cartesian in execution plan, check whether the tables are joined using a common condition. If there is no join condition between two tables mentioned, then the merge join cartesian cannot be avoided. 
 
 
 
