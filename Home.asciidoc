@@ -24,3 +24,22 @@ Hence, in this case the EMPLOYEES table should be accessed using EMPLOYEE_ID IN 
 
 9. **Case Study 8:** Whenever there is an OR condition both the columns in the OR operator has to be scanned separately using a separate index
 
+
+Recommendations:
+-----------------
+1. Use Truncate instead of Delete
+2. Use ROWID while deleting duplicate rows
+3. Use frequent commit while deleting large amount of data
+4. Use count(colume_name) instead of count(*) or count(1)
+5. Use where clause instead of Having clause (Except group function)
+6. Minimize the lookups in where clause queries
+7. Use multi column update while doing updates
+8. Always use table aliases in SQL queries
+9. Use exists instead of IN
+10. Use NOT exists instead of NOT IN
+11. Use EXISTS in place of DISTINCT for two or three table joins
+12. Avoid functions on indexed columns in where clause
+13. Use IN in place of OR in WHERE clause filters
+14. Avoid IS NULL or IS NOT NULL on Indexed columns
+15. USe >0 in place of !=0
+16. Using Oracle hints like /*+ APPEND PARALLEL NOCACHE.....*/
