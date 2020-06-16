@@ -24,6 +24,18 @@ Hence, in this case the EMPLOYEES table should be accessed using EMPLOYEE_ID IN 
 
 9. **Case Study 8:** Whenever there is an OR condition both the columns in the OR operator has to be scanned separately using a separate index
 
+10. **Case Study 9:** The use_concat hint requests that a union all execution plan be used for all OR conditions in the query, rewriting the query into multiple queries. The use_concat hint is commonly invoked when a SQL query has OR conditions in the where clause.
+
+Whenever there is an OR condition both the columns in the OR operator has to be scanned separately using separate index. This is accomplished by INDEX_JOIN hint. Index EMP_DEPARTMENT_IX will scan E.DEPARTMENT_ID = 10 and expect one row. Similarly, Index EMP_EMP_ID_PK will scan for E.EMPLOYEE_ID = 101 and expect 1 row again. These two rows will further be given for join operation with the department's table.
+
+11. **Case Study 10:** In this case E.JOB_ID='ST_MAN' will be accessed using INDEX EMP_JOB_IX and E.DEPARTMENT_ID = 100 will be accessed using INDEX EMP_DEPARTMENT_IX separatley and a view will be created out of these which is the index$_join$001. THis view then performs a join operation with the departments table. There is a btree index access path rather then bitmpat conversion which we have seen in INDEX_COMBINE hint.
+
+12. **Case Study 11:** When dealing with co-related subqueries, make sure that the co-related subquery is not executed first. THis will make all the rows from the outer table to be passed in as an arguemnt to the co-related subquery. The simple resolution is to pass less and less number of row values inside the co-related subquery.
+
+
+
+
+
 
 Recommendations:
 -----------------
