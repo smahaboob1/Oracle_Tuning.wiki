@@ -43,3 +43,7 @@ Recommendations:
 14. Avoid IS NULL or IS NOT NULL on Indexed columns
 15. USe >0 in place of !=0
 16. Using Oracle hints like /*+ APPEND PARALLEL NOCACHE.....*/
+
+
+HINTS
+http://psoug.org/reference/hints.html
