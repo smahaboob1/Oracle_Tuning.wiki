@@ -68,7 +68,7 @@ Recommendations:
 http://psoug.org/reference/hints.html
 
 
-**HINTS**
+**EXPLAIN PLAN**
 SELECT /*+ GATHER_PALN_STATISTICS */ 
            "PERSONID",
            "POSITIONID",
