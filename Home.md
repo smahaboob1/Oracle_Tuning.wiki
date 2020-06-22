@@ -66,3 +66,20 @@ Recommendations:
 
 **HINTS**
 http://psoug.org/reference/hints.html
+
+
+**HINTS**
+SELECT /*+ GATHER_PALN_STATISTICS */ 
+           "PERSONID",
+           "POSITIONID",
+           "COMPANY"
+       FROM
+           "DEPT" "T1"
+       WHERE
+           "POSITIONID" = :1
+           AND "COMPANY" = :2
+               AND "POSITIONID" = :3
+                   AND "COMPANY" = :4
+
+
+select * from table(dbms_xplan.display_cursor(format=>'ALLSTATS LAST +PEEKED_BINDS +cost +bytes +outline'));
